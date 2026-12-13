@@ -221,7 +221,7 @@ export const siteConfig: SiteConfig = {
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   // The charity's site links no social media accounts (listed in `pending`).
-  social: [],
+  social: [{ label: '', href: '' }],
   // Not published by the charity; awaiting its confirmation (listed in `pending`).
   ein: '',
   phone: { display: '907-305-0910', tel: '19073050910' },
@@ -250,7 +250,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['ein', 'guidestar', 'social'],
+  pending: ['ein', 'guidestar'],
 }
 
 function configuredBasePath(): string {
